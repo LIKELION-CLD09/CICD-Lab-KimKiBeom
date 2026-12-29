@@ -1,0 +1,1 @@
+﻿Hello MinIO S3 from Windows PowerShell!
