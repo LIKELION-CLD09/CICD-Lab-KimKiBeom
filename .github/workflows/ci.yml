@@ -1,5 +1,6 @@
 name: Spring Boot CI
 
+# 푸시 이벤트 또는 풀 리퀘스트 이벤트 발생 시 실행
 on:
   push:
     branches: [ main ]
