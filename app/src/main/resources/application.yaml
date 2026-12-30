@@ -12,9 +12,9 @@ spring:
       - optional:file:../app/.env[.properties]
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    # localhost:3306 / reservation 고정. 없으면 createDatabaseIfNotExist 로 DB 생성
-    #url: jdbc:mysql://host.docker.internal:3306/reservation?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
-    url: jdbc:mysql://localhost:3306/reservation?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    # 호스트에서 bootRun: MYSQL_HOST=localhost (docker compose 포트 매핑)
+    # 앱도 컨테이너로 띄울 때: MYSQL_HOST=mysql
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_DATABASE:reservation}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
     username: ${MYSQL_USER:root}
     password: ${MYSQL_PASSWORD}
   jpa:

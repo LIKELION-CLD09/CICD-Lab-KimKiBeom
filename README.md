@@ -16,5 +16,6 @@ CICD-Lab-KimKiBeom/
 
 1. 이 저장소를 로컬로 `git clone` 합니다.
 2. Spring Boot 소스는 `app/` 루트(Gradle·`src/`·`Dockerfile`)에 두고, 로컬 시크릿은 `app/.env`(`app/.env.example` 참고)로 관리합니다.
-3. Nginx 설정, Docker Compose, 배포 스크립트, Kubernetes 매니페스트는 `deploy/` 폴더에서 관리합니다.
-4. 저장소의 Issues 탭에 등록된 1주차 일일 실습 체크리스트를 진행하며 완료 항목을 체크하고 이슈를 마감합니다.
+3. MySQL은 `app/`에서 `docker compose up -d`로 컨테이너를 띄운 뒤 `./gradlew bootRun` 합니다.
+4. Nginx 설정, 배포 스크립트, Kubernetes 매니페스트는 `deploy/` 폴더에서 관리합니다.
+5. 저장소의 Issues 탭에 등록된 1주차 일일 실습 체크리스트를 진행하며 완료 항목을 체크하고 이슈를 마감합니다.
